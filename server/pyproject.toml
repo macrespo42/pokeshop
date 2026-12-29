@@ -1,0 +1,23 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "macrespo42", email = "macrespo@student.42.fr" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.170.3",
+    "ruff>=0.17.8",
+]
+
+[project.scripts]
+server = "server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.fastapi]
+entrypoint = "src.main:app"
